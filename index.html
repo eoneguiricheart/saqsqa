@@ -1,0 +1,1113 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Catalog Parfumuri</title>
+
+<style>
+body{
+    font-family:Arial,sans-serif;
+    background:#f5f5f5;
+    margin:20px;
+}
+
+h1{
+    text-align:center;
+}
+
+#search{
+    width:100%;
+    max-width:500px;
+    display:block;
+    margin:20px auto;
+    padding:12px;
+    font-size:18px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:10px;
+    padding:15px;
+    box-shadow:0 0 10px rgba(0,0,0,.15);
+}
+
+.nr{
+    color:red;
+    font-weight:bold;
+    font-size:18px;
+}
+
+h3{
+    margin:10px 0;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Catalog Parfumuri</h1>
+
+<input type="text" id="search" placeholder="Caută după nume sau număr..." onkeyup="cauta()">
+
+<div class="container" id="lista">
+
+<div class="card">
+<div class="nr">#089</div>
+<h3>Yves Saint Laurent - Mon Paris</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 089</p>
+</div>
+
+<div class="card">
+<div class="nr">#090</div>
+<h3>Dior - Poison Girl</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 090</p>
+</div>
+
+<div class="card">
+<div class="nr">#093</div>
+<h3>Crez - Aventus For Her</h3>
+<p>30 ML - 29.50€</p>
+<p>70 ML - 57.00€</p>
+<p>Cod: 093</p>
+</div>
+
+<div class="card">
+<div class="nr">#096</div>
+<h3>Chanel - Gabrielle</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 096</p>
+</div>
+
+<div class="card">
+<div class="nr">#097</div>
+<h3>Salvatore Ferragamo - Amo</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 097</p>
+</div>
+
+<div class="card">
+<div class="nr">#098</div>
+<h3>Dior - Joy</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 098</p>
+</div>
+
+<div class="card">
+<div class="nr">#109</div>
+<h3>Dior - J'adore L'Or</h3>
+<p>50 ML - 52.00€</p>
+<p>Cod: 109</p>
+</div>
+
+<div class="card">
+<div class="nr">#115</div>
+<h3>Lancôme - Idôle</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 115</p>
+</div>
+
+<div class="card">
+<div class="nr">#116</div>
+<h3>Cacharel - Yes I Am</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 116</p>
+</div>
+
+<div class="card">
+<div class="nr">#119</div>
+<h3>Jean Paul Gaultier - So Scandal</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 119</p>
+</div>
+
+<div class="card">
+<div class="nr">#120</div>
+<h3>Guerlain - La Petite Robe Noire</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 120</p>
+</div>
+
+<div class="card">
+<div class="nr">#121</div>
+<h3>Givenchy - L'Interdit</h3>
+<p>30 ML - 18.00€</p>
+<p>70 ML - 35.00€</p>
+<p>Cod: 121</p>
+</div>
+
+<div class="card">
+<div class="nr">#122</div>
+<h3>Yves Saint Laurent - Libre</h3>
+<p>30 ML - 25.50€</p>
+<p>70 ML - 48.00€</p>
+<p>Cod: 122</p>
+</div>
+
+<div class="card">
+<div class="nr">#123</div>
+<h3>Kilian - Good Girl Gone Bad</h3>
+<p>50 ML - 52.00€</p>
+<p>Cod: 123</p>
+</div>
+
+<div class="card">
+<div class="nr">#131</div>
+<h3>Carolina Herrera - Good Girl</h3>
+<p>30 ML - 25.50€</p>
+<p>70 ML - 48.00€</p>
+<p>Cod: 131</p>
+</div>
+
+<div class="card">
+<div class="nr">#132</div>
+<h3>Giorgio Armani - My Way</h3>
+<p>30 ML - 23.50€</p>
+<p>70 ML - 45.00€</p>
+<p>Cod: 132</p>
+</div>
+
+<div class="card">
+  <div class="nr">#133</div>
+  <h3>Prada - Paradox</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 133</p>
+</div>
+
+<div class="card">
+  <div class="nr">#145</div>
+  <h3>Dolce & Gabbana - Devotion</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 145</p>
+</div>
+
+<div class="card">
+  <div class="nr">#151</div>
+  <h3>Gucci - Guilty</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 151</p>
+</div>
+
+<div class="card">
+  <div class="nr">#153</div>
+  <h3>Chloé - Chloé</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 153</p>
+</div>
+
+<div class="card">
+  <div class="nr">#154</div>
+  <h3>Chloé - Love Chloé</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 154</p>
+</div>
+
+<div class="card">
+  <div class="nr">#156</div>
+  <h3>Hugo Boss - The Scent For Her</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 156</p>
+</div>
+
+<div class="card">
+  <div class="nr">#158</div>
+  <h3>Gucci - Flora</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 158</p>
+</div>
+
+<div class="card">
+  <div class="nr">#159</div>
+  <h3>Burberry - Burberry For Women</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 159</p>
+</div>
+
+<div class="card">
+  <div class="nr">#148</div>
+  <h3>Burberry - Goddess Burberry</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 148</p>
+</div>
+
+<div class="card">
+  <div class="nr">#161</div>
+  <h3>Valentino - Born In Roma Intense Donna</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 161</p>
+</div>
+
+<div class="card">
+  <div class="nr">#006</div>
+  <h3>Yves Saint Laurent - Opium</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 006</p>
+</div>
+
+<div class="card">
+  <div class="nr">#007</div>
+  <h3>Dior - J'adore</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 007</p>
+</div>
+
+<div class="card">
+  <div class="nr">#010</div>
+  <h3>Thierry Mugler - Alien</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 010</p>
+</div>
+
+<div class="card">
+  <div class="nr">#011</div>
+  <h3>Dolce & Gabbana - Light Blue</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 011</p>
+</div>
+
+<div class="card">
+  <div class="nr">#014</div>
+  <h3>Yves Saint Laurent - Manifesto</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 014</p>
+</div>
+
+<div class="card">
+  <div class="nr">#019</div>
+  <h3>Paco Rabanne - Lady Million</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 019</p>
+</div>
+
+<div class="card">
+  <div class="nr">#023</div>
+  <h3>Dior - Hypnotic Poison</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 023</p>
+</div>
+
+<div class="card">
+  <div class="nr">#024</div>
+  <h3>Chanel - Nr. 5</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 024</p>
+</div>
+
+<div class="card">
+  <div class="nr">#025</div>
+  <h3>Narcis Rodriguez - For Her</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 025</p>
+</div>
+
+<div class="card">
+  <div class="nr">#026</div>
+  <h3>Kenzo - Flower</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 026</p>
+</div>
+
+<div class="card">
+  <div class="nr">#027</div>
+  <h3>Lancome - Tresor</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 027</p>
+</div>
+
+<div class="card">
+  <div class="nr">#028</div>
+  <h3>Thierry Mugler - Angel</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 028</p>
+</div>
+
+<div class="card">
+  <div class="nr">#029</div>
+  <h3>Issey Miyake - L'Eau d'Issey</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 029</p>
+</div>
+
+<div class="card">
+  <div class="nr">#039</div>
+  <h3>Dior - MissDior</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 039</p>
+</div>
+
+<div class="card">
+  <div class="nr">#040</div>
+  <h3>Lancome - Hypnose</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 040</p>
+</div>
+
+<div class="card">
+  <div class="nr">#042</div>
+  <h3>Lancome - La Vie Est Belle</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 042</p>
+</div>
+
+<div class="card">
+  <div class="nr">#047</div>
+  <h3>Versace - Crystal Noir</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 047</p>
+</div>
+
+<div class="card">
+  <div class="nr">#049</div>
+  <h3>Dolce & Gabbana - Dolce</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 049</p>
+</div>
+
+<div class="card">
+  <div class="nr">#051</div>
+  <h3>Chanel - Coco Mademoiselle</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 051</p>
+</div>
+
+<div class="card">
+  <div class="nr">#053</div>
+  <h3>Narcis Rodriguez - Narciso</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 053</p>
+</div>
+
+<div class="card">
+  <div class="nr">#055</div>
+  <h3>Yves Saint Laurent - Black Opium</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 055</p>
+</div>
+
+<div class="card">
+  <div class="nr">#056</div>
+  <h3>Givenchy - Ange ou Demon</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 056</p>
+</div>
+
+<div class="card">
+  <div class="nr">#057</div>
+  <h3>Bvlgari - Omnia Amethyst</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 057</p>
+</div>
+
+<div class="card">
+  <div class="nr">#064</div>
+  <h3>Bvlgari - Omnia Indian Garnet</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 064</p>
+</div>
+
+<div class="card">
+  <div class="nr">#067</div>
+  <h3>Paco Rabanne - Olympea</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 067</p>
+</div>
+
+<div class="card">
+  <div class="nr">#070</div>
+  <h3>Dolce & Gabbana - The One</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 070</p>
+</div>
+
+<div class="card">
+  <div class="nr">#071</div>
+  <h3>Chanel - Allure</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 071</p>
+</div>
+
+<div class="card">
+  <div class="nr">#076</div>
+  <h3>Armani - Acqua di Gioia</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 076</p>
+</div>
+
+<div class="card">
+  <div class="nr">#080</div>
+  <h3>Armani - Si</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 080</p>
+</div>
+
+<div class="card">
+  <div class="nr">#081</div>
+  <h3>Jean Paul Gaultier - Classique</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 081</p>
+</div>
+
+<div class="card">
+  <div class="nr">#082</div>
+  <h3>Salvatore Ferragamo - Signorina</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 082</p>
+</div>
+
+<div class="card">
+  <div class="nr">#085</div>
+  <h3>Chanel - Chance</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 085</p>
+</div>
+
+<div class="card">
+  <div class="nr">#136</div>
+  <h3>Dior - Homme Intense</h3>
+  <p>30 ML - 23.50€</p>
+  <p>70 ML - 45.00€</p>
+  <p>Cod: 136</p>
+</div>
+
+<div class="card">
+  <div class="nr">#140</div>
+  <h3>Versace - Eros</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 140</p>
+</div>
+
+<div class="card">
+  <div class="nr">#147</div>
+  <h3>Hugo Boss - Boss Bottled Absolu</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 147</p>
+</div>
+
+<div class="card">
+  <div class="nr">#150</div>
+  <h3>Hugo Boss - Hugo</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 150</p>
+</div>
+
+<div class="card">
+  <div class="nr">#152</div>
+  <h3>Gucci - Guilty Pour Hommei</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 152</p>
+</div>
+
+<div class="card">
+  <div class="nr">#160</div>
+  <h3>Burberry - Brit for Men</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 160</p>
+</div>
+
+<div class="card">
+  <div class="nr">#157</div>
+  <h3>Hugo Boss - Boss The Scent</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 157</p>
+</div>
+
+<div class="card">
+  <div class="nr">#162</div>
+  <h3>Valentino - Born in Roma Intense</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 162</p>
+</div>
+
+<div class="card">
+  <div class="nr">#044</div>
+  <h3>Crez - Silver Mountain Water</h3>
+  <p>30 ML - 25.50€</p>
+  <p>70 ML - 48.00€</p>
+  <p>Cod: 044</p>
+</div>
+
+<div class="card">
+  <div class="nr">#054</div>
+  <h3>Tom Ford - Black Orchid</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 054</p>
+</div>
+
+<div class="card">
+  <div class="nr">#072</div>
+  <h3>Reminiscence - Patchouli</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 072</p>
+</div>
+
+<div class="card">
+  <div class="nr">#073</div>
+  <h3>Crez - Himalaya</h3>
+  <p>30 ML - 25.50€</p>
+  <p>70 ML - 48.00€</p>
+  <p>Cod: 073</p>
+</div>
+
+<div class="card">
+  <div class="nr">#099</div>
+  <h3>Tom Ford - Mandarino di Amalfi</h3>
+  <p>30 ML - 23.50€</p>
+  <p>70 ML - 45.00€</p>
+  <p>Cod: 099</p>
+</div>
+
+<div class="card">
+  <div class="nr">#100</div>
+  <h3>Montale - White Aoud</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 100</p>
+</div>
+
+<div class="card">
+  <div class="nr">#101</div>
+  <h3>Dolce & Gabbana - Velvet Amber Skin</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 101</p>
+</div>
+
+<div class="card">
+  <div class="nr">#102</div>
+  <h3>Dolce & Gabbana - Velvet Amber Sun</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 102</p>
+</div>
+
+<div class="card">
+  <div class="nr">#105</div>
+  <h3>Montale - Intense Café</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 105</p>
+</div>
+
+<div class="card">
+  <div class="nr">#106</div>
+  <h3>Tom Ford - Fucking Fabulous</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 106</p>
+</div>
+
+<div class="card">
+  <div class="nr">#110</div>
+  <h3>Kirkè - Tiziana Terenzi</h3>
+  <p>30 ML - 25.50€</p>
+  <p>70 ML - 48.00€</p>
+  <p>Cod: 110</p>
+</div>
+
+<div class="card">
+  <div class="nr">#111</div>
+  <h3>Tom Ford - Lost Cherry</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 111</p>
+</div>
+
+<div class="card">
+  <div class="nr">#112</div>
+  <h3>Tom Ford - Neroli Portofino</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 112</p>
+</div>
+
+<div class="card">
+  <div class="nr">#114</div>
+  <h3>Louis Vuitton - Ombre Nomade</h3>
+  <p>30 ML - 25.50€</p>
+  <p>70 ML - 48.00€</p>
+  <p>Cod: 114</p>
+</div>
+
+<div class="card">
+  <div class="nr">#117</div>
+  <h3>Tom Ford - Tobacco Vanille</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 117</p>
+</div>
+
+<div class="card">
+  <div class="nr">#118</div>
+  <h3>Maison F. Kurkdjian - Baccarat Rouge 540</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 118</p>
+</div>
+
+<div class="card">
+  <div class="nr">#001</div>
+  <h3>Paco Rabanne - One Million</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 001</p>
+</div>
+
+<div class="card">
+  <div class="nr">#002</div>
+  <h3>Armani - Acqua di Gio</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 002</p>
+</div>
+
+<div class="card">
+  <div class="nr">#003</div>
+  <h3>Dior - Fahrenheit</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 003</p>
+</div>
+
+<div class="card">
+  <div class="nr">#004</div>
+  <h3>Dolce & Gabbana - The One</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 004</p>
+</div>
+
+<div class="card">
+  <div class="nr">#012</div>
+  <h3>Dior - Eau Sauvage</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 012</p>
+</div>
+
+<div class="card">
+  <div class="nr">#015</div>
+  <h3>Laura Biagiotti - Roma Uomo</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 015</p>
+</div>
+
+<div class="card">
+  <div class="nr">#016</div>
+  <h3>Jean Paul Gaultier - Le Male</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 016</p>
+</div>
+
+<div class="card">
+  <div class="nr">#018</div>
+  <h3>Cartier - Declaration</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 018</p>
+</div>
+
+<div class="card">
+  <div class="nr">#020</div>
+  <h3>Yves Saint Laurent - La Nuit de L'Homme</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 020</p>
+</div>
+
+<div class="card">
+  <div class="nr">#021</div>
+  <h3>Dolce &amp; Gabbana - Light Blue for Him</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 021</p>
+</div>
+
+<div class="card">
+  <div class="nr">#022</div>
+  <h3>Hermes - Terre d'Hermes</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 022</p>
+</div>
+
+<div class="card">
+  <div class="nr">#030</div>
+  <h3>Paco Rabanne - Black XS</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 030</p>
+</div>
+
+<div class="card">
+  <div class="nr">#032</div>
+  <h3>Viktor & Rolf - Spicebomb</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 032</p>
+</div>
+
+<div class="card">
+  <div class="nr">#033</div>
+  <h3>Armani - Code</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 033</p>
+</div>
+
+<div class="card">
+  <div class="nr">#037</div>
+  <h3>Bvlgari - Man</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 037</p>
+</div>
+
+<div class="card">
+  <div class="nr">#038</div>
+  <h3>Chanel - Bleu de Chanel</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 038</p>
+</div>
+
+<div class="card">
+  <div class="nr">#048</div>
+  <h3>Chanel - Allure Homme</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 048</p>
+</div>
+
+<div class="card">
+  <div class="nr">#052</div>
+  <h3>Cartier - Pasha</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 052</p>
+</div>
+
+<div class="card">
+  <div class="nr">#061</div>
+  <h3>Paco Rabanne - Invictus</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 061</p>
+</div>
+
+<div class="card">
+  <div class="nr">#062</div>
+  <h3>Dolce & Gabbana - Intenso</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 062</p>
+</div>
+
+<div class="card">
+  <div class="nr">#068</div>
+  <h3>Crez - Aventus</h3>
+  <p>30 ML - 29.50€</p>
+  <p>70 ML - 57.00€</p>
+  <p>Cod: 068</p>
+</div>
+
+<div class="card">
+  <div class="nr">#069</div>
+  <h3>Prafum Roma - Acqva di Sale</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 069</p>
+</div>
+
+<div class="card">
+  <div class="nr">#074</div>
+  <h3>Nasomatto - Black Afgano</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 074</p>
+</div>
+
+<div class="card">
+  <div class="nr">#075</div>
+  <h3>Clive Christian - X For Him</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 075</p>
+</div>
+
+<div class="card">
+  <div class="nr">#079</div>
+  <h3>Yves Saint Laurent - Myslf</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 079</p>
+</div>
+
+<div class="card">
+  <div class="nr">#084</div>
+  <h3>Versace - Dylan Blue</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 084</p>
+</div>
+
+<div class="card">
+  <div class="nr">#086</div>
+  <h3>Mont Blanc - Legend</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 086</p>
+</div>
+
+<div class="card">
+  <div class="nr">#087</div>
+  <h3>Azzaro - Wanred</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 087</p>
+</div>
+
+<div class="card">
+  <div class="nr">#088</div>
+  <h3>Bvlgari - Man In Black</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 088</p>
+</div>
+
+<div class="card">
+  <div class="nr">#091</div>
+  <h3>Azzaro - Chrome</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 091</p>
+</div>
+
+<div class="card">
+  <div class="nr">#094</div>
+  <h3>Dior - Sauvage</h3>
+  <p>30 ML - 25.50€</p>
+  <p>70 ML - 48.00€</p>
+  <p>Cod: 094</p>
+</div>
+
+<div class="card">
+  <div class="nr">#113</div>
+  <h3>Louis Vuitton - Sur La Route</h3>
+  <p>30 ML - 29.50€</p>
+  <p>70 ML - 57.00€</p>
+  <p>Cod: 113</p>
+</div>
+
+<div class="card">
+  <div class="nr">#124</div>
+  <h3>Morph - Zeta</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 124</p>
+</div>
+
+<div class="card">
+  <div class="nr">#125</div>
+  <h3>Tom Ford - Sole Di Positano</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 125</p>
+</div>
+
+<div class="card">
+  <div class="nr">#126</div>
+  <h3>Tom Ford - Eau de Soleil Blanc</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 126</p>
+</div>
+
+<div class="card">
+  <div class="nr">#127</div>
+  <h3>Tom Ford - Oud Wood</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 127</p>
+</div>
+
+<div class="card">
+  <div class="nr">#128</div>
+  <h3>Tom Ford - Vanille Fatale</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 128</p>
+</div>
+
+<div class="card">
+  <div class="nr">#129</div>
+  <h3>Xerjoff - Erba Pura</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 129</p>
+</div>
+
+<div class="card">
+  <div class="nr">#130</div>
+  <h3>Orto Parisi - Megamare</h3>
+  <p>50 ML - 65.00€</p>
+  <p>Cod: 130</p>
+</div>
+
+<div class="card">
+  <div class="nr">#134</div>
+  <h3>Tom Ford - Bitter Peach</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 134</p>
+</div>
+
+<div class="card">
+  <div class="nr">#135</div>
+  <h3>Christian Dior - Bois d'Argent</h3>
+  <p>30 ML - 29.50€</p>
+  <p>70 ML - 57.00€</p>
+  <p>Cod: 135</p>
+</div>
+
+<div class="card">
+  <div class="nr">#137</div>
+  <h3>Xerjoff - Naxos</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 137</p>
+</div>
+
+<div class="card">
+  <div class="nr">#138</div>
+  <h3>Obiect - Wood Whisper</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 138</p>
+</div>
+
+<div class="card">
+  <div class="nr">#139</div>
+  <h3>Louis Vuitton - Les Sables Roses</h3>
+  <p>50 ML - 65.00€</p>
+  <p>Cod: 139</p>
+</div>
+
+<div class="card">
+  <div class="nr">#141</div>
+  <h3>The Spirit of Dubai - Dubai Turath</h3>
+  <p>50 ML - 65.00€</p>
+  <p>Cod: 141</p>
+</div>
+
+<div class="card">
+  <div class="nr">#142</div>
+  <h3>Tom Ford - Ombre Leather</h3>
+  <p>30 ML - 29.50€</p>
+  <p>70 ML - 57.00€</p>
+  <p>Cod: 142</p>
+</div>
+
+<div class="card">
+  <div class="nr">#143</div>
+  <h3>Matiere Premiere - Vanilla Powder</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 143</p>
+</div>
+
+<div class="card">
+  <div class="nr">#144</div>
+  <h3>Grandinile Toscanei</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 144</p>
+</div>
+
+<div class="card">
+  <div class="nr">#146</div>
+  <h3>Balmain - Rouge</h3>
+  <p>50 ML - 52.00€</p>
+  <p>Cod: 146</p>
+</div>
+
+<div class="card">
+  <div class="nr">#155</div>
+  <h3>Calvin Klein - CK One</h3>
+  <p>30 ML - 18.00€</p>
+  <p>70 ML - 35.00€</p>
+  <p>Cod: 155</p>
+</div>
+
+</div>
+
+<script>
+function cauta(){
+let input=document.getElementById("search").value.toLowerCase();
+let card=document.getElementsByClassName("card");
+
+for(let i=0;i<card.length;i++){
+let text=card[i].innerText.toLowerCase();
+
+if(text.includes(input)){
+card[i].style.display="block";
+}else{
+card[i].style.display="none";
+}
+}
+}
+</script>
+
+</body>
+</html>
